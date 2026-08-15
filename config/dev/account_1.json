@@ -1,0 +1,7 @@
+{
+  "site":"site_2",
+  "ssh":
+  {
+  "host":"site_host2"
+  }
+}
