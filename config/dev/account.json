@@ -1,6 +1,6 @@
 {
   "site":"site_1",
-  ssh:
+  "ssh":
   {
   "host":"site_host1"
   }
